@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>J. Kyle Amora | Game &amp; app developer, animator and 3D creator</title>
+<meta name="description" content="Portfolio of Johnn Kyle E. Amora: game development in Unity, 3D character modeling and digital art.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 2 36 11v18L20 38 4 29V11Z' fill='%23090505' stroke='%23e0283a' stroke-width='3'/%3E%3Cpath d='M14 12v13l-3 2M22 12v16M22 20l7-7M23 19l6 9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#home" aria-label="J. Kyle Amora, back to top"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11v18L20 38 4 29V11Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 11l16 9 16-9M20 20v18" fill="none" stroke="currentColor" stroke-width="1" opacity=".45"/><path d="M14 12v13l-3 2M22 12v16M22 20l7-7M23 19l6 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>J. Kyle Amora</span></a>
+  <nav aria-label="Main"><a href="#skills">My skills</a><a href="#work">Work</a><a href="#art">Art</a><a href="#contact">Contact</a></nav>
+</div><div class="progress" id="progress" aria-hidden="true"></div></header>
+
+<main>
+<div class="stage" id="stage">
+<div class="bg" aria-hidden="true"><div class="bgtrack" id="bgtrack">
+  <img src="images/bg-1.jpg" alt="" draggable="false">
+  <img src="images/bg-2.jpg" alt="" draggable="false">
+  <img src="images/bg-3.jpg" alt="" draggable="false">
+</div></div>
+<section class="wrap hero" id="home">
+  <img class="avatar" src="images/portrait.jpg" alt="Portrait of Johnn Kyle E. Amora">
+  <div class="intro">
+    <p class="hello">Hello, I’m</p>
+    <h1>Johnn<br>Kyle<br>E. Amora</h1>
+    <p class="role">Game &amp; app developer, animator and 3D creator.</p>
+    <p class="bio">I build playable worlds, animate the characters who live in them, and model the props, armor and creatures they carry. Based in Cagayan de Oro, Philippines.</p>
+    <a class="btn" href="#contact">Work with me</a>
+  </div>
+  <div class="viewer-wrap">
+    <div class="viewer" id="viewer" role="img" aria-label="Winged demon character model shown at three stages of production">
+      <div class="track" id="track">
+        <img class="v" src="images/slide-3.jpg" alt="" draggable="false">
+        <img class="v" src="images/model-full.jpg" alt="" draggable="false">
+        <img class="v" src="images/model-closeup.jpg" alt="" draggable="false">
+      </div>
+      <p class="readout" id="readout" aria-live="polite"></p>
+      <button class="arrow prev" id="vPrev" type="button" aria-label="Previous stage">&#8249;</button>
+      <button class="arrow next" id="vNext" type="button" aria-label="Next stage">&#8250;</button>
+    </div>
+    <div class="stages" id="stages" role="tablist" aria-label="Model stage">
+      <button role="tab" type="button"><b>Sculpt</b><span>Form and silhouette</span></button>
+      <button role="tab" type="button"><b>Texture</b><span>Color and material</span></button>
+      <button role="tab" type="button"><b>Topology</b><span>Clean quads, game-ready</span></button>
+    </div>
+  </div>
+</section>
+<div class="bgctl" role="group" aria-label="Background images">
+  <button class="bgarrow" id="bgPrev" type="button" aria-label="Previous background">&#8249;</button>
+  <div class="dots" id="bgDots"><button type="button" aria-label="Background 1"></button><button type="button" aria-label="Background 2"></button><button type="button" aria-label="Background 3"></button></div>
+  <button class="bgarrow" id="bgNext" type="button" aria-label="Next background">&#8250;</button>
+</div>
+</div>
+
+<section class="wrap" id="work">
+  <h2>Inside Ashen Realms</h2>
+  <p class="lead">A third-person online RPG concept built in Unity: demanding boss encounters, stamina-based combat, party roles and a world shaped by ancient dragon factions. It is in development, not a published game. Select a marker to see how the scene is put together.</p>
+  <div class="editor">
+    <div class="bar"><i></i><i></i><i></i><span>Ashen Realms - MMORPG - Unity 2022.3.4f1</span></div>
+    <div class="canvas" id="canvas">
+      <img src="images/game-view.jpg" width="1672" height="941" alt="The Ashen Realms village scene open in the Unity editor, showing hierarchy, inspector, project assets and game view">
+      <button class="pin" style="left:8%;top:36%" type="button" aria-label="Scene hierarchy"></button>
+      <button class="pin" style="left:42%;top:45%" type="button" aria-label="The village scene"></button>
+      <button class="pin" style="left:88%;top:30%" type="button" aria-label="Character controller"></button>
+      <button class="pin" style="left:42%;top:83%" type="button" aria-label="Environment prefabs"></button>
+      <button class="pin" style="left:81%;top:85%" type="button" aria-label="Game view"></button>
+    </div>
+    <div class="note" aria-live="polite"><h3 id="nt"></h3><p id="nx"></p></div>
+  </div>
+</section>
+
+<section class="wrap art" id="art">
+  <button class="art-img" id="artBtn" type="button" aria-label="View Celestial Guardian full size"><img src="images/celestial-guardian.jpg" alt="Celestial Guardian: a winged figure with a halo of golden light holding a glowing college seal"></button>
+  <div>
+    <h2>Celestial Guardian</h2>
+    <p class="role">Digital art, original work</p>
+    <p class="bio">A fantasy character illustration with dramatic wings, radiant energy and a college seal glowing in an open palm. Drawn over three days, November 16 to 18.</p>
+    <p class="bio">Lighting and silhouette are what I think about first here, the same things that decide whether a 3D model reads well in a game.</p>
+  </div>
+</section>
+
+<section class="wrap" id="skills">
+  <h2>Skills</h2>
+  <p class="lead">I’m early in my journey. Each meter shows where I am today, and every project moves one of them up.</p>
+  <ul class="skills">
+    <li><h3>Programming</h3><p>Game logic, player input, collisions and debugging in C#, C++ or Python.</p><div class="meter" data-level="3" role="img" aria-label="Practicing, level 3 of 5"><span></span><span></span><span></span><span></span><span></span><em>Practicing</em></div></li>
+    <li><h3>Game engines</h3><p>Building, testing and exporting projects in Unity, Unreal Engine or Godot.</p><div class="meter" data-level="3" role="img" aria-label="Practicing, level 3 of 5"><span></span><span></span><span></span><span></span><span></span><em>Practicing</em></div></li>
+    <li><h3>Game design</h3><p>Mechanics, rules and level layouts shaped through prototyping and playtesting.</p><div class="meter" data-level="2" role="img" aria-label="Learning, level 2 of 5"><span></span><span></span><span></span><span></span><span></span><em>Learning</em></div></li>
+    <li><h3>2D/3D art and UI</h3><p>Sprites, models, textures, animation and clear interfaces.</p><div class="meter" data-level="4" role="img" aria-label="Comfortable, level 4 of 5"><span></span><span></span><span></span><span></span><span></span><em>Comfortable</em></div></li>
+    <li><h3>Problem-solving</h3><p>Breaking down bugs, scoping features realistically and iterating on feedback.</p><div class="meter" data-level="3" role="img" aria-label="Practicing, level 3 of 5"><span></span><span></span><span></span><span></span><span></span><em>Practicing</em></div></li>
+  </ul>
+</section>
+
+<section class="wrap contact" id="contact">
+  <h2>Let’s make something worth playing.</h2>
+  <p class="lead">I’m open to learning, collaborating on student projects, and meeting people who enjoy creating.</p>
+  <a class="btn" href="https://www.facebook.com/johnne.kyle.amora.2024/directory_links" target="_blank" rel="noopener noreferrer">Find me on Facebook</a>
+</section>
+</main>
+<footer class="wrap">&copy; <span id="y"></span> Johnne Kyle E. Amora</footer>
+<dialog id="lb" aria-label="Enlarged image"><button class="x" id="lbx" type="button" aria-label="Close">&times;</button><img src="images/celestial-guardian.jpg" alt="Celestial Guardian, full size"></dialog>
+<script src="script.js"></script>
+</body>
+</html>
